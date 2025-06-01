@@ -10,8 +10,8 @@
 ## 顶流入口地址发布页
 ## 【地址1】：<a href="https://whbl1.xyz/look/go.html" target="_blank">https://whbl1.xyz/look/go.html</a>
 ## 淫乱社区地址发布页
-## 【地址1】：<a href="https://ylsq006.buzz/yl/sq.html"target="_blank">https://ylsq006.buzz/yl/sq.html</a>
+## 【地址1】：<a href="https://ylsq006.buzz/yl/sq.html" target="_blank">https://ylsq006.buzz/yl/sq.html</a>
 ## Top热搜榜地址发布页
-## 【地址1】：<a href="https://resouprimo02.xyz/joy/note.html"target="_blank">https://resouprimo02.xyz/joy/note.html</a>
+## 【地址1】：<a href="https://resouprimo02.xyz/joy/note.html" target="_blank">https://resouprimo02.xyz/joy/note.html</a>
 【防迷路联系邮箱】：dalaohua@protonmail.com
 [重要提示：一定记得收藏本页面，方便找到回家的路！]
